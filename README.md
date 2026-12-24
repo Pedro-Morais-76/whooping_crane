@@ -45,7 +45,7 @@ scripts/
 data/
     cranes.csv                    32,628 sightings (year, month, day, lat, lon, count, state, gbif_key)
     ne_50m_*.geojson              Natural Earth map layers (land, lakes, borders, state lines, rivers)
-    SR_50M.zip, SR_50M.tif        Natural Earth shaded relief (large; see the note below)
+    SR_50M.zip                    Natural Earth shaded relief (see the note below)
     photo/p2.jpg                  source photograph for the silhouette
 output/
     whooping_crane_migration.mp4  the video
@@ -55,7 +55,7 @@ output/
 
 The scripts are numbered in the order they are run. Each one starts with a description of what it does, how to run it, and what it needs and produces, and is commented step by step.
 
-**Note on large files.** `data/SR_50M.tif` is about 58 MB and `data/SR_50M.zip` about 11 MB. GitHub warns about files over 50 MB. Neither needs to be uploaded: `01_download.py` downloads the zip and `03_render.py` unpacks it.
+**Note on the shaded relief.** The relief image itself, `data/SR_50M.tif` (about 58 MB), is not in this repository because it is too large. Nothing needs to be done about it: `03_render.py` unpacks it from `data/SR_50M.zip` the first time it draws the map.
 
 ## Requirements
 
