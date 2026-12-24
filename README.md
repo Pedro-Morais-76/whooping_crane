@@ -123,7 +123,7 @@ The fitted values (pace, dates, spread) are reported in `FINDINGS.md`.
 
 ## Data sources and credits
 
-- **Occurrence data:** EOD – eBird Observation Dataset, Cornell Lab of Ornithology, accessed through [GBIF.org](https://www.gbif.org) on 23 December 2026 (https://doi.org/10.15468/aomfnb). GBIF lists the dataset under the [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), so `data/cranes.csv`, which is an extract of it, may be shared provided the dataset is credited. Full citation below. Every row of `data/cranes.csv` comes from this one dataset (GBIF dataset key `4fa7b334-ce0d-4e88-aaae-2e0c138d049e`), and the `gbif_key` column holds GBIF's identifier for each record, so any row can be traced back to its source. Use of the data is also subject to the [GBIF data user agreement](https://www.gbif.org/terms/data-user).
+- **Occurrence data:** EOD – eBird Observation Dataset, Cornell Lab of Ornithology, accessed through [GBIF.org](https://www.gbif.org) on 23 December 2026 (https://doi.org/10.15468/aomfnb). GBIF lists the dataset under the [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), so `data/cranes.csv`, which is an extract of it, may be shared provided the dataset is credited. The extract used here is registered as a GBIF derived dataset: https://doi.org/10.15468/dd.6s8jmt. Full citations below. Every row of `data/cranes.csv` comes from this one dataset (GBIF dataset key `4fa7b334-ce0d-4e88-aaae-2e0c138d049e`), and the `gbif_key` column holds GBIF's identifier for each record, so any row can be traced back to its source. Use of the data is also subject to the [GBIF data user agreement](https://www.gbif.org/terms/data-user).
 - **Basemap:** [Natural Earth](https://www.naturalearthdata.com), public domain.
 - **Crane silhouette:** traced from a public-domain U.S. Department of Agriculture photograph, "Whooping Crane in flight in Texas" (Wikimedia Commons).
 - **Inspiration:** the style of the video was inspired by the animal migration videos produced by [GeoPanda](https://www.facebook.com/geopandamaps), in particular "Blue Whales: California to the Costa Rica Dome".
@@ -132,7 +132,11 @@ The fitted values (pace, dates, spread) are reported in `FINDINGS.md`.
 
 Morais, P. (2026). *Whooping Crane Migration: one year on the flyway* [video and code]. University of Texas Marine Science Institute.
 
-When using the data or the video, please also cite the source dataset, as given by GBIF:
+The exact set of records used here (`data/cranes.csv`) is registered with GBIF as a derived dataset, and should be cited when using the data or the video:
+
+> GBIF.org derived dataset, registered 24 December 2026. https://doi.org/10.15468/dd.6s8jmt
+
+Please also cite the source dataset, as given by GBIF:
 
 > Imani J, Audette C, Auer T, Barker S, Barry J, Charnoky M, Crowley C, Curtis J, Davies I, Davis C, Diaz R, Feinberg S, Fink D, Ganger J, Garrett J, Hanks C, Hayes M, Hochachka W, Iliff M, Jordan A, Ligocki S, Long T, Morris W, Morrow S, Oldham L, Padilla Obregon F, Robinson O, Rodewald A, Schloss M, Sims B, Smith A, Smith J, Smith M, Stillman A, Stokowski M, Strimas-Mackey M, Sullivan B, Tedeschi A, Weber D, Wolf H, Wood C (2026). EOD – eBird Observation Dataset. Cornell Lab of Ornithology. Sampling event dataset https://doi.org/10.15468/aomfnb accessed via GBIF.org on 2026-12-23.
 

@@ -22,6 +22,7 @@ Companion to the video `output/whooping_crane_migration.mp4` (40 seconds, 1080×
 | Records downloaded | 32,628 georeferenced records (downloaded 23 December 2026) |
 | Records used in the video | 28,534 records from 2010 to 2025 |
 | Fields used | date, latitude, longitude, individual count, state/province |
+| DOI of the records downloaded | https://doi.org/10.15468/dd.6s8jmt (GBIF derived dataset) |
 
 Records by month (all years) are strongly concentrated in winter:
 
@@ -111,7 +112,7 @@ The caption under the season name changes on these dates: "Northbound" from 19 M
 
 ## Credits
 
-- Occurrence data: EOD – eBird Observation Dataset, Cornell Lab of Ornithology, via GBIF.org (https://doi.org/10.15468/aomfnb), licensed CC BY 4.0.
+- Occurrence data: EOD – eBird Observation Dataset, Cornell Lab of Ornithology, via GBIF.org (https://doi.org/10.15468/aomfnb), licensed CC BY 4.0. The records used here are registered as a GBIF derived dataset: https://doi.org/10.15468/dd.6s8jmt.
 - Basemap: Natural Earth.
 - Crane silhouette: traced from a public-domain U.S. Department of Agriculture photograph (Wikimedia Commons, "Whooping Crane in flight in Texas").
 
